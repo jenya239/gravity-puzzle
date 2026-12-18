@@ -1,0 +1,14 @@
+{
+  "name": "gravity-puzzle",
+  "private": true,
+  "type": "module",
+  "description": "SOLA — a one-gesture gravity puzzle. Levels are generated, solved, and playtested by simulated humans.",
+  "scripts": {
+    "pipeline": "node tools/pipeline.js",
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

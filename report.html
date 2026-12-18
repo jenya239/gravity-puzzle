@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOLA — pipeline report</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #140c0c; color: #e6d7c3;
+    font: 16px/1.5 Palatino, "Iowan Old Style", Georgia, serif;
+  }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 18px 80px; }
+  .scroll { overflow-x: auto; max-width: 100%; }
+  h1 { font-weight: 500; letter-spacing: 0.18em; font-size: 28px; margin-bottom: 0; }
+  h1 span { color: #ffb703; }
+  h2 { font-weight: 500; letter-spacing: 0.08em; font-size: 18px; margin-top: 36px; }
+  p, li { color: #f0e4d4; }
+  .muted { color: #8d97a3; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 18px 0; }
+  .card { background: #1c1212; border: 1px solid rgba(230,215,195,0.16); padding: 12px 14px; border-radius: 12px; }
+  .card b { display: block; font-size: 22px; color: #ffb703; font-weight: 500; }
+  .card span { color: #8d97a3; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+  figure.chart { margin: 16px 0 8px; }
+  figcaption { margin-bottom: 6px; letter-spacing: 0.08em; text-transform: uppercase; font-size: 12px; color: #8d97a3; }
+  svg { width: 100%; height: auto; border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 13px; }
+  th, td { text-align: right; padding: 4px 6px; border-bottom: 1px solid rgba(230,215,195,0.1); }
+  th:nth-child(2), td:nth-child(2), th:nth-child(3), td:nth-child(3), th:first-child, td:first-child { text-align: left; }
+  .rejects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .reject { background: #1c1212; border-radius: 12px; padding: 10px 12px; border: 1px solid rgba(230,215,195,0.14); }
+  .reject header { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; }
+  .reject strong { color: #ffb703; font-weight: 500; }
+  .reject span, .reject p { color: #8d97a3; font-size: 12px; }
+  pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.15; color: #e6d7c3; margin: 8px 0 0; }
+  a { color: #ffb703; }
+</style>
+</head>
+<body>
+<main>
+  <p class="muted"><a href="index.html">SOLA</a> · autonomous levels</p>
+  <h1>SOL<span>A</span> REPORT</h1>
+  <p>Seed 20261218. 40 trials per persona. 14s of search, playtests, and selection. Amber ticks on the axis mark teaching levels and breathers.</p>
+  <section class="cards">
+    <div class="card"><span>levels</span><b>50</b></div>
+    <div class="card"><span>mean success</span><b>80.1%</b></div>
+    <div class="card"><span>mean aha</span><b>0.38</b></div>
+    <div class="card"><span>mean opt</span><b>4.7</b></div>
+    <div class="card"><span>first 10 ≥</span><b>81.7%</b></div>
+    <div class="card"><span>mechanic</span><b>mirror</b></div>
+  </section>
+  <h2>Persona success</h2>
+  <figure class="chart">
+    <figcaption>First-try success</figcaption>
+    <svg viewBox="0 0 820 320" role="img" aria-label="First-try success">
+      <rect width="820" height="320" fill="#1c1212"/>
+      <line x1="52" y1="278.0" x2="802" y2="278.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="282.0" text-anchor="end" fill="#8d97a3" font-size="11">0.00</text><line x1="52" y1="217.5" x2="802" y2="217.5" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="221.5" text-anchor="end" fill="#8d97a3" font-size="11">0.25</text><line x1="52" y1="157.0" x2="802" y2="157.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="161.0" text-anchor="end" fill="#8d97a3" font-size="11">0.50</text><line x1="52" y1="96.5" x2="802" y2="96.5" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="100.5" text-anchor="end" fill="#8d97a3" font-size="11">0.75</text><line x1="52" y1="36.0" x2="802" y2="36.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="40.0" text-anchor="end" fill="#8d97a3" font-size="11">1.00</text><line x1="52" y1="108.6" x2="802" y2="108.6" stroke="#ffb703" stroke-opacity="0.45" stroke-dasharray="4 4"/><line x1="52" y1="72.3" x2="802" y2="72.3" stroke="#ffb703" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+      <line x1="52.0" y1="36" x2="52.0" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="52.0" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">1</text><line x1="128.5" y1="36" x2="128.5" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="128.5" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">6</text><line x1="205.1" y1="36" x2="205.1" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="205.1" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">11</text><line x1="281.6" y1="36" x2="281.6" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="281.6" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">16</text><line x1="358.1" y1="36" x2="358.1" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="358.1" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">21</text><line x1="434.7" y1="36" x2="434.7" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="434.7" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">26</text><line x1="511.2" y1="36" x2="511.2" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="511.2" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">31</text><line x1="587.7" y1="36" x2="587.7" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="587.7" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">36</text><line x1="664.2" y1="36" x2="664.2" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="664.2" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">41</text><line x1="740.8" y1="36" x2="740.8" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="740.8" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">46</text>
+      <path d="M52.0,36.0 L67.3,42.1 L82.6,36.0 L97.9,48.1 L113.2,36.0 L128.5,36.0 L143.8,60.2 L159.1,36.0 L174.4,48.1 L189.8,36.0 L205.1,42.1 L220.4,48.1 L235.7,66.3 L251.0,54.1 L266.3,78.4 L281.6,78.4 L296.9,66.3 L312.2,90.4 L327.5,48.1 L342.8,66.3 L358.1,48.1 L373.4,84.4 L388.7,66.3 L404.0,66.3 L419.3,66.3 L434.7,72.3 L450.0,84.4 L465.3,96.5 L480.6,54.1 L495.9,108.6 L511.2,36.0 L526.5,42.1 L541.8,60.2 L557.1,84.4 L572.4,72.3 L587.7,84.4 L603.0,72.3 L618.3,90.4 L633.6,66.3 L648.9,84.4 L664.2,42.1 L679.6,72.3 L694.9,60.2 L710.2,90.4 L725.5,120.7 L740.8,60.2 L756.1,78.4 L771.4,108.6 L786.7,90.4 L802.0,90.4" fill="none" stroke="#e6d7c3" stroke-width="2.2"/><path d="M52.0,60.2 L67.3,36.0 L82.6,66.3 L97.9,96.5 L113.2,72.3 L128.5,42.1 L143.8,108.6 L159.1,169.1 L174.4,48.1 L189.8,60.2 L205.1,60.2 L220.4,138.9 L235.7,72.3 L251.0,144.9 L266.3,144.9 L281.6,150.9 L296.9,205.4 L312.2,223.6 L327.5,102.6 L342.8,157.0 L358.1,78.4 L373.4,108.6 L388.7,144.9 L404.0,211.4 L419.3,217.5 L434.7,96.5 L450.0,193.3 L465.3,199.4 L480.6,265.9 L495.9,193.3 L511.2,72.3 L526.5,144.9 L541.8,72.3 L557.1,150.9 L572.4,181.2 L587.7,205.4 L603.0,211.4 L618.3,211.4 L633.6,114.6 L648.9,211.4 L664.2,102.6 L679.6,199.4 L694.9,211.4 L710.2,205.4 L725.5,205.4 L740.8,138.9 L756.1,229.6 L771.4,217.5 L786.7,235.6 L802.0,241.7" fill="none" stroke="#c23b45" stroke-width="2.2"/><path d="M52.0,36.0 L67.3,36.0 L82.6,42.1 L97.9,36.0 L113.2,36.0 L128.5,42.1 L143.8,36.0 L159.1,36.0 L174.4,36.0 L189.8,36.0 L205.1,36.0 L220.4,36.0 L235.7,36.0 L251.0,36.0 L266.3,42.1 L281.6,36.0 L296.9,36.0 L312.2,36.0 L327.5,36.0 L342.8,36.0 L358.1,54.1 L373.4,36.0 L388.7,42.1 L404.0,36.0 L419.3,36.0 L434.7,36.0 L450.0,36.0 L465.3,36.0 L480.6,36.0 L495.9,36.0 L511.2,36.0 L526.5,36.0 L541.8,36.0 L557.1,36.0 L572.4,36.0 L587.7,36.0 L603.0,42.1 L618.3,36.0 L633.6,42.1 L648.9,36.0 L664.2,42.1 L679.6,42.1 L694.9,42.1 L710.2,36.0 L725.5,36.0 L740.8,36.0 L756.1,36.0 L771.4,42.1 L786.7,36.0 L802.0,36.0" fill="none" stroke="#3dbea5" stroke-width="2.2"/><path d="M52.0,44.0 L67.3,37.9 L82.6,48.1 L97.9,60.2 L113.2,48.1 L128.5,40.1 L143.8,68.2 L159.1,80.3 L174.4,44.0 L189.8,44.0 L205.1,46.2 L220.4,74.2 L235.7,58.3 L251.0,78.4 L266.3,88.5 L281.6,88.5 L296.9,102.6 L312.2,116.6 L327.5,62.1 L342.8,86.3 L358.1,60.2 L373.4,76.4 L388.7,84.4 L404.0,104.5 L419.3,106.7 L434.7,68.2 L450.0,104.5 L465.3,110.5 L480.6,118.8 L495.9,112.7 L511.2,48.1 L526.5,74.2 L541.8,56.1 L557.1,90.4 L572.4,96.5 L587.7,108.6 L603.0,108.6 L618.3,112.7 L633.6,74.2 L648.9,110.5 L664.2,62.1 L679.6,104.5 L694.9,104.5 L710.2,110.5 L725.5,120.7 L740.8,78.4 L756.1,114.6 L771.4,122.6 L786.7,120.7 L802.0,122.6" fill="none" stroke="#ffb703" stroke-width="2.6"/><path d="M52.0,40.8 L67.3,45.7 L82.6,50.5 L97.9,55.4 L113.2,60.2 L128.5,52.9 L143.8,60.2 L159.1,65.0 L174.4,67.5 L189.8,72.3 L205.1,52.9 L220.4,72.3 L235.7,60.2 L251.0,79.6 L266.3,86.8 L281.6,94.1 L296.9,98.9 L312.2,103.8 L327.5,62.6 L342.8,94.1 L358.1,55.4 L373.4,74.7 L388.7,82.0 L404.0,89.2 L419.3,96.5 L434.7,65.0 L450.0,94.1 L465.3,98.9 L480.6,103.8 L495.9,106.2 L511.2,55.4 L526.5,77.1 L541.8,65.0 L557.1,89.2 L572.4,96.5 L587.7,101.3 L603.0,98.9 L618.3,103.8 L633.6,67.5 L648.9,106.2 L664.2,55.4 L679.6,79.6 L694.9,89.2 L710.2,96.5 L725.5,101.3 L740.8,65.0 L756.1,98.9 L771.4,103.8 L786.7,106.2 L802.0,108.6" fill="none" stroke="#e7a0ab" stroke-width="2.2" stroke-dasharray="5 4"/>
+      <circle cx="52.0" cy="278" r="3.5" fill="#ffb703"/><circle cx="128.5" cy="278" r="3.5" fill="#ffb703"/><circle cx="205.1" cy="278" r="3.5" fill="#ffb703"/><circle cx="235.7" cy="278" r="3.5" fill="#ffb703"/><circle cx="327.5" cy="278" r="3.5" fill="#ffb703"/><circle cx="358.1" cy="278" r="3.5" fill="#ffb703"/><circle cx="434.7" cy="278" r="3.5" fill="#ffb703"/><circle cx="511.2" cy="278" r="3.5" fill="#ffb703"/><circle cx="541.8" cy="278" r="3.5" fill="#ffb703"/><circle cx="633.6" cy="278" r="3.5" fill="#ffb703"/><circle cx="664.2" cy="278" r="3.5" fill="#ffb703"/><circle cx="740.8" cy="278" r="3.5" fill="#ffb703"/>
+      <rect x="52" y="12" width="14" height="4" fill="#e6d7c3"/><text x="72" y="17" fill="#e6d7c3" font-size="12">novice</text><rect x="202" y="12" width="14" height="4" fill="#c23b45"/><text x="222" y="17" fill="#e6d7c3" font-size="12">rusher</text><rect x="352" y="12" width="14" height="4" fill="#3dbea5"/><text x="372" y="17" fill="#e6d7c3" font-size="12">thinker</text><rect x="502" y="12" width="14" height="4" fill="#ffb703"/><text x="522" y="17" fill="#e6d7c3" font-size="12">mean</text><rect x="652" y="12" width="14" height="4" fill="#e7a0ab"/><text x="672" y="17" fill="#e6d7c3" font-size="12">target</text>
+    </svg>
+  </figure>
+  <h2>Aha</h2>
+  <figure class="chart">
+    <figcaption>Aha score</figcaption>
+    <svg viewBox="0 0 820 320" role="img" aria-label="Aha score">
+      <rect width="820" height="320" fill="#1c1212"/>
+      <line x1="52" y1="278.0" x2="802" y2="278.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="282.0" text-anchor="end" fill="#8d97a3" font-size="11">0.00</text><line x1="52" y1="217.5" x2="802" y2="217.5" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="221.5" text-anchor="end" fill="#8d97a3" font-size="11">0.18</text><line x1="52" y1="157.0" x2="802" y2="157.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="161.0" text-anchor="end" fill="#8d97a3" font-size="11">0.35</text><line x1="52" y1="96.5" x2="802" y2="96.5" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="100.5" text-anchor="end" fill="#8d97a3" font-size="11">0.53</text><line x1="52" y1="36.0" x2="802" y2="36.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="40.0" text-anchor="end" fill="#8d97a3" font-size="11">0.71</text>
+      <line x1="52.0" y1="36" x2="52.0" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="52.0" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">1</text><line x1="128.5" y1="36" x2="128.5" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="128.5" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">6</text><line x1="205.1" y1="36" x2="205.1" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="205.1" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">11</text><line x1="281.6" y1="36" x2="281.6" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="281.6" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">16</text><line x1="358.1" y1="36" x2="358.1" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="358.1" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">21</text><line x1="434.7" y1="36" x2="434.7" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="434.7" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">26</text><line x1="511.2" y1="36" x2="511.2" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="511.2" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">31</text><line x1="587.7" y1="36" x2="587.7" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="587.7" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">36</text><line x1="664.2" y1="36" x2="664.2" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="664.2" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">41</text><line x1="740.8" y1="36" x2="740.8" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="740.8" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">46</text>
+      <path d="M52.0,263.3 L67.3,274.9 L82.6,263.3 L97.9,263.3 L113.2,263.3 L128.5,273.6 L143.8,117.5 L159.1,167.8 L174.4,274.9 L189.8,273.6 L205.1,273.6 L220.4,117.5 L235.7,256.8 L251.0,56.9 L266.3,56.9 L281.6,113.7 L296.9,117.5 L312.2,53.8 L327.5,129.4 L342.8,129.4 L358.1,270.5 L373.4,167.8 L388.7,128.8 L404.0,61.3 L419.3,61.3 L434.7,167.8 L450.0,117.5 L465.3,117.5 L480.6,36.0 L495.9,167.8 L511.2,263.3 L526.5,167.8 L541.8,245.8 L557.1,61.3 L572.4,38.4 L587.7,61.3 L603.0,38.4 L618.3,61.3 L633.6,245.8 L648.9,61.3 L664.2,229.1 L679.6,38.4 L694.9,129.4 L710.2,38.4 L725.5,38.4 L740.8,268.4 L756.1,129.4 L771.4,38.4 L786.7,113.7 L802.0,129.4" fill="none" stroke="#ffb703" stroke-width="2.2"/>
+      <circle cx="52.0" cy="278" r="3.5" fill="#ffb703"/><circle cx="128.5" cy="278" r="3.5" fill="#ffb703"/><circle cx="205.1" cy="278" r="3.5" fill="#ffb703"/><circle cx="235.7" cy="278" r="3.5" fill="#ffb703"/><circle cx="327.5" cy="278" r="3.5" fill="#ffb703"/><circle cx="358.1" cy="278" r="3.5" fill="#ffb703"/><circle cx="434.7" cy="278" r="3.5" fill="#ffb703"/><circle cx="511.2" cy="278" r="3.5" fill="#ffb703"/><circle cx="541.8" cy="278" r="3.5" fill="#ffb703"/><circle cx="633.6" cy="278" r="3.5" fill="#ffb703"/><circle cx="664.2" cy="278" r="3.5" fill="#ffb703"/><circle cx="740.8" cy="278" r="3.5" fill="#ffb703"/>
+      <rect x="52" y="12" width="14" height="4" fill="#ffb703"/><text x="72" y="17" fill="#e6d7c3" font-size="12">aha</text>
+    </svg>
+  </figure>
+  <h2>Difficulty curve</h2>
+  <figure class="chart">
+    <figcaption>Difficulty</figcaption>
+    <svg viewBox="0 0 820 320" role="img" aria-label="Difficulty">
+      <rect width="820" height="320" fill="#1c1212"/>
+      <line x1="52" y1="278.0" x2="802" y2="278.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="282.0" text-anchor="end" fill="#8d97a3" font-size="11">0.00</text><line x1="52" y1="217.5" x2="802" y2="217.5" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="221.5" text-anchor="end" fill="#8d97a3" font-size="11">0.25</text><line x1="52" y1="157.0" x2="802" y2="157.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="161.0" text-anchor="end" fill="#8d97a3" font-size="11">0.50</text><line x1="52" y1="96.5" x2="802" y2="96.5" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="100.5" text-anchor="end" fill="#8d97a3" font-size="11">0.75</text><line x1="52" y1="36.0" x2="802" y2="36.0" stroke="#e6d7c3" stroke-opacity="0.18"/><text x="44" y="40.0" text-anchor="end" fill="#8d97a3" font-size="11">1.00</text>
+      <line x1="52.0" y1="36" x2="52.0" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="52.0" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">1</text><line x1="128.5" y1="36" x2="128.5" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="128.5" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">6</text><line x1="205.1" y1="36" x2="205.1" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="205.1" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">11</text><line x1="281.6" y1="36" x2="281.6" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="281.6" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">16</text><line x1="358.1" y1="36" x2="358.1" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="358.1" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">21</text><line x1="434.7" y1="36" x2="434.7" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="434.7" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">26</text><line x1="511.2" y1="36" x2="511.2" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="511.2" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">31</text><line x1="587.7" y1="36" x2="587.7" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="587.7" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">36</text><line x1="664.2" y1="36" x2="664.2" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="664.2" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">41</text><line x1="740.8" y1="36" x2="740.8" y2="278" stroke="#e6d7c3" stroke-opacity="0.08"/><text x="740.8" y="302" text-anchor="middle" fill="#8d97a3" font-size="11">46</text>
+      <path d="M52.0,260.6 L67.3,264.0 L82.6,258.2 L97.9,251.6 L113.2,258.2 L128.5,267.1 L143.8,242.9 L159.1,228.1 L174.4,260.6 L189.8,264.9 L205.1,263.7 L220.4,239.5 L235.7,242.7 L251.0,221.4 L266.3,215.8 L281.6,223.1 L296.9,215.8 L312.2,190.4 L327.5,233.7 L342.8,228.6 L358.1,240.7 L373.4,238.3 L388.7,227.7 L404.0,210.5 L419.3,209.3 L434.7,234.7 L450.0,214.8 L465.3,211.4 L480.6,195.5 L495.9,218.5 L511.2,258.2 L526.5,231.3 L541.8,249.4 L557.1,209.3 L572.4,218.5 L587.7,208.1 L603.0,203.7 L618.3,197.2 L633.6,239.5 L648.9,207.1 L664.2,235.4 L679.6,206.1 L694.9,209.8 L710.2,202.7 L725.5,197.2 L740.8,228.6 L756.1,196.0 L771.4,196.0 L786.7,197.2 L802.0,191.6" fill="none" stroke="#c23b45" stroke-width="2.2"/>
+      <circle cx="52.0" cy="278" r="3.5" fill="#ffb703"/><circle cx="128.5" cy="278" r="3.5" fill="#ffb703"/><circle cx="205.1" cy="278" r="3.5" fill="#ffb703"/><circle cx="235.7" cy="278" r="3.5" fill="#ffb703"/><circle cx="327.5" cy="278" r="3.5" fill="#ffb703"/><circle cx="358.1" cy="278" r="3.5" fill="#ffb703"/><circle cx="434.7" cy="278" r="3.5" fill="#ffb703"/><circle cx="511.2" cy="278" r="3.5" fill="#ffb703"/><circle cx="541.8" cy="278" r="3.5" fill="#ffb703"/><circle cx="633.6" cy="278" r="3.5" fill="#ffb703"/><circle cx="664.2" cy="278" r="3.5" fill="#ffb703"/><circle cx="740.8" cy="278" r="3.5" fill="#ffb703"/>
+      <rect x="52" y="12" width="14" height="4" fill="#c23b45"/><text x="72" y="17" fill="#e6d7c3" font-size="12">difficulty</text>
+    </svg>
+  </figure>
+  <h2>Generated versus kept</h2>
+  <figure class="chart">
+    <figcaption>Candidates generated versus kept</figcaption>
+    <svg viewBox="0 0 820 300" role="img" aria-label="Candidates generated versus kept">
+      <rect width="820" height="300" fill="#1c1212"/>
+      <rect x="95.2" y="121.7" width="28" height="130.3" fill="#8d97a3" rx="2"/><text x="109.2" y="115.7" text-anchor="middle" fill="#e6d7c3" font-size="11">10877</text><rect x="115.2" y="251.6" width="28" height="0.4" fill="#ffb703" rx="2"/><text x="129.2" y="245.6" text-anchor="middle" fill="#e6d7c3" font-size="11">32</text><rect x="147.2" y="251.9" width="28" height="0.1" fill="#3dbea5" rx="2"/><text x="161.2" y="245.9" text-anchor="middle" fill="#e6d7c3" font-size="11">10</text><text x="127.2" y="280" text-anchor="middle" fill="#e6d7c3" font-size="13">base</text><rect x="245.6" y="106.4" width="28" height="145.6" fill="#8d97a3" rx="2"/><text x="259.6" y="100.4" text-anchor="middle" fill="#e6d7c3" font-size="11">12154</text><rect x="265.6" y="251.6" width="28" height="0.4" fill="#ffb703" rx="2"/><text x="279.6" y="245.6" text-anchor="middle" fill="#e6d7c3" font-size="11">32</text><rect x="297.6" y="251.9" width="28" height="0.1" fill="#3dbea5" rx="2"/><text x="311.6" y="245.9" text-anchor="middle" fill="#e6d7c3" font-size="11">10</text><text x="277.6" y="280" text-anchor="middle" fill="#e6d7c3" font-size="13">crate</text><rect x="396.0" y="36.0" width="28" height="216.0" fill="#8d97a3" rx="2"/><text x="410.0" y="30.0" text-anchor="middle" fill="#e6d7c3" font-size="11">18035</text><rect x="416.0" y="251.4" width="28" height="0.6" fill="#ffb703" rx="2"/><text x="430.0" y="245.4" text-anchor="middle" fill="#e6d7c3" font-size="11">53</text><rect x="448.0" y="251.9" width="28" height="0.1" fill="#3dbea5" rx="2"/><text x="462.0" y="245.9" text-anchor="middle" fill="#e6d7c3" font-size="11">10</text><text x="428.0" y="280" text-anchor="middle" fill="#e6d7c3" font-size="13">oneway</text><rect x="546.4" y="38.8" width="28" height="213.2" fill="#8d97a3" rx="2"/><text x="560.4" y="32.8" text-anchor="middle" fill="#e6d7c3" font-size="11">17800</text><rect x="566.4" y="251.3" width="28" height="0.7" fill="#ffb703" rx="2"/><text x="580.4" y="245.3" text-anchor="middle" fill="#e6d7c3" font-size="11">61</text><rect x="598.4" y="251.9" width="28" height="0.1" fill="#3dbea5" rx="2"/><text x="612.4" y="245.9" text-anchor="middle" fill="#e6d7c3" font-size="11">10</text><text x="578.4" y="280" text-anchor="middle" fill="#e6d7c3" font-size="13">mirror</text><rect x="696.8" y="61.4" width="28" height="190.6" fill="#8d97a3" rx="2"/><text x="710.8" y="55.4" text-anchor="middle" fill="#e6d7c3" font-size="11">15918</text><rect x="716.8" y="251.3" width="28" height="0.7" fill="#ffb703" rx="2"/><text x="730.8" y="245.3" text-anchor="middle" fill="#e6d7c3" font-size="11">60</text><rect x="748.8" y="251.9" width="28" height="0.1" fill="#3dbea5" rx="2"/><text x="762.8" y="245.9" text-anchor="middle" fill="#e6d7c3" font-size="11">10</text><text x="728.8" y="280" text-anchor="middle" fill="#e6d7c3" font-size="13">twin</text>
+      <g font-size="12" fill="#e6d7c3">
+        <rect x="52" y="14" width="12" height="8" fill="#8d97a3"/><text x="70" y="22">unique evaluated</text>
+        <rect x="210" y="14" width="12" height="8" fill="#ffb703"/><text x="228" y="22">structurally kept</text>
+        <rect x="370" y="14" width="12" height="8" fill="#3dbea5"/><text x="388" y="22">shipped</text>
+      </g>
+    </svg>
+  </figure>
+  <h2>Why this mechanic set</h2>
+  <p>Mirrors won the pilot on the same search budget: quality 0.514 against plates 0.434. In that sample the glass had the higher aha (0.253 vs 0.141) and players still finished the levels (84% first-try vs 78%). A slash is a visible wrong idea — the greedy slide misses the socket, and a two-ply look finds the tilt that feeds the glass. Plates more often behaved like a hidden wall: either the crate was already the obvious move, or the personas quit. Crates, one-way arrows, and twin gems stayed, one band each. Sticky fusion was not shipped; gluing a piece down is hard to read and hard to undo, and these four rules already change the graph. Personas remember only a few positions and sometimes rewind; the game itself leaves undo unlimited so a dead end can be walked back.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>arm</th><th>n</th><th>aha</th><th>success</th><th>give-up</th><th>in band</th><th>quality</th></tr></thead>
+    <tbody>
+      <tr><td>mirror</td><td>8</td><td>0.25</td><td>84.4%</td><td>15.6%</td><td>50%</td><td>0.51</td></tr><tr><td>plate</td><td>8</td><td>0.14</td><td>78.4%</td><td>21.6%</td><td>50%</td><td>0.43</td></tr>
+    </tbody>
+  </table></div>
+  <h2>Rejected</h2>
+  <div class="rejects">
+    <article class="reject">
+    <header><strong>unsolvable</strong> <span>base </span></header>
+    <pre>######
+###..#
+##.#A#
+###.##
+#..x##
+######</pre>
+    
+  </article><article class="reject">
+    <header><strong>unsolvable</strong> <span>base </span></header>
+    <pre>######
+###..#
+##.#A#
+###.##
+#..x.#
+######</pre>
+    
+  </article><article class="reject">
+    <header><strong>deep</strong> <span>base opt 3 · aha 0.21 · lookahead 3</span></header>
+    <pre>#####
+#..x#
+#..##
+#..A#
+#.###
+#####</pre>
+    
+  </article><article class="reject">
+    <header><strong>too_short</strong> <span>base opt 1</span></header>
+    <pre>#####
+#...#
+###.#
+#...#
+#...#
+#A.x#
+#####</pre>
+    
+  </article><article class="reject">
+    <header><strong>too_short</strong> <span>base opt 1</span></header>
+    <pre>######
+#....#
+#.##.#
+#.#..#
+#.A.x#
+######</pre>
+    
+  </article><article class="reject">
+    <header><strong>brute</strong> <span>base opt 6 · aha 0.70 · lookahead 4</span></header>
+    <pre>######
+#.x###
+##..##
+#.#..#
+#A...#
+######</pre>
+    
+  </article><article class="reject">
+    <header><strong>deep</strong> <span>base opt 3 · aha 0.21 · lookahead 3</span></header>
+    <pre>######
+##...#
+#...x#
+#....#
+#.####
+#.A..#
+######</pre>
+    
+  </article><article class="reject">
+    <header><strong>brute</strong> <span>base opt 6 · aha 0.70 · lookahead 5</span></header>
+    <pre>######
+#....#
+#x...#
+####.#
+##...#
+#A.#.#
+######</pre>
+    
+  </article><article class="reject">
+    <header><strong>persona_hard</strong> <span>base opt 5 · aha 0.03 · lookahead 1</span></header>
+    <pre>#####
+#...#
+#x..#
+#..##
+#A.##
+#####</pre>
+    <p>A short sample of the thinker already failed, or the board sat outside the 64–94% screen.</p>
+  </article><article class="reject">
+    <header><strong>persona_hard</strong> <span>base opt 5 · aha 0.03 · lookahead 1</span></header>
+    <pre>######
+#...x#
+#.####
+#....#
+##.A##
+######</pre>
+    <p>A short sample of the thinker already failed, or the board sat outside the 64–94% screen.</p>
+  </article>
+  </div>
+  <h2>All 50</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>#</th><th>role</th><th>band</th><th>opt</th><th>aha</th><th>diff</th><th>target</th><th>success</th><th>novice</th><th>rusher</th><th>thinker</th></tr></thead>
+    <tbody><tr>
+        <td>1</td><td>teaching</td><td>base</td><td>3</td>
+        <td>0.04</td><td>0.07</td><td>98%</td><td>96.7%</td>
+        <td>100%</td><td>90%</td><td>100%</td>
+      </tr><tr>
+        <td>2</td><td>gentle</td><td>base</td><td>3</td>
+        <td>0.01</td><td>0.06</td><td>96%</td><td>99.2%</td>
+        <td>97.5%</td><td>100%</td><td>100%</td>
+      </tr><tr>
+        <td>3</td><td>gentle</td><td>base</td><td>3</td>
+        <td>0.04</td><td>0.08</td><td>94%</td><td>95%</td>
+        <td>100%</td><td>87.5%</td><td>97.5%</td>
+      </tr><tr>
+        <td>4</td><td>gentle</td><td>base</td><td>3</td>
+        <td>0.04</td><td>0.11</td><td>92%</td><td>90%</td>
+        <td>95%</td><td>75%</td><td>100%</td>
+      </tr><tr>
+        <td>5</td><td>gentle</td><td>base</td><td>3</td>
+        <td>0.04</td><td>0.08</td><td>90%</td><td>95%</td>
+        <td>100%</td><td>85%</td><td>100%</td>
+      </tr><tr>
+        <td>6</td><td>breather</td><td>base</td><td>2</td>
+        <td>0.01</td><td>0.04</td><td>93%</td><td>98.3%</td>
+        <td>100%</td><td>97.5%</td><td>97.5%</td>
+      </tr><tr>
+        <td>7</td><td>gentle</td><td>base</td><td>4</td>
+        <td>0.47</td><td>0.14</td><td>90%</td><td>86.7%</td>
+        <td>90%</td><td>70%</td><td>100%</td>
+      </tr><tr>
+        <td>8</td><td>gentle</td><td>base</td><td>4</td>
+        <td>0.32</td><td>0.21</td><td>88%</td><td>81.7%</td>
+        <td>100%</td><td>45%</td><td>100%</td>
+      </tr><tr>
+        <td>9</td><td>gentle</td><td>base</td><td>3</td>
+        <td>0.01</td><td>0.07</td><td>87%</td><td>96.7%</td>
+        <td>95%</td><td>95%</td><td>100%</td>
+      </tr><tr>
+        <td>10</td><td>gentle</td><td>base</td><td>2</td>
+        <td>0.01</td><td>0.05</td><td>85%</td><td>96.7%</td>
+        <td>100%</td><td>90%</td><td>100%</td>
+      </tr><tr>
+        <td>11</td><td>teaching</td><td>crate</td><td>2</td>
+        <td>0.01</td><td>0.06</td><td>93%</td><td>95.8%</td>
+        <td>97.5%</td><td>90%</td><td>100%</td>
+      </tr><tr>
+        <td>12</td><td>standard</td><td>crate</td><td>4</td>
+        <td>0.47</td><td>0.16</td><td>85%</td><td>84.2%</td>
+        <td>95%</td><td>57.5%</td><td>100%</td>
+      </tr><tr>
+        <td>13</td><td>breather</td><td>crate</td><td>3</td>
+        <td>0.06</td><td>0.15</td><td>90%</td><td>90.8%</td>
+        <td>87.5%</td><td>85%</td><td>100%</td>
+      </tr><tr>
+        <td>14</td><td>standard</td><td>crate</td><td>5</td>
+        <td>0.65</td><td>0.23</td><td>82%</td><td>82.5%</td>
+        <td>92.5%</td><td>55%</td><td>100%</td>
+      </tr><tr>
+        <td>15</td><td>standard</td><td>crate</td><td>5</td>
+        <td>0.65</td><td>0.26</td><td>79%</td><td>78.3%</td>
+        <td>82.5%</td><td>55%</td><td>97.5%</td>
+      </tr><tr>
+        <td>16</td><td>standard</td><td>crate</td><td>6</td>
+        <td>0.48</td><td>0.23</td><td>76%</td><td>78.3%</td>
+        <td>82.5%</td><td>52.5%</td><td>100%</td>
+      </tr><tr>
+        <td>17</td><td>standard</td><td>crate</td><td>4</td>
+        <td>0.47</td><td>0.26</td><td>74%</td><td>72.5%</td>
+        <td>87.5%</td><td>30%</td><td>100%</td>
+      </tr><tr>
+        <td>18</td><td>standard</td><td>crate</td><td>7</td>
+        <td>0.66</td><td>0.36</td><td>72%</td><td>66.7%</td>
+        <td>77.5%</td><td>22.5%</td><td>100%</td>
+      </tr><tr>
+        <td>19</td><td>breather</td><td>crate</td><td>5</td>
+        <td>0.43</td><td>0.18</td><td>89%</td><td>89.2%</td>
+        <td>95%</td><td>72.5%</td><td>100%</td>
+      </tr><tr>
+        <td>20</td><td>standard</td><td>crate</td><td>5</td>
+        <td>0.43</td><td>0.20</td><td>76%</td><td>79.2%</td>
+        <td>87.5%</td><td>50%</td><td>100%</td>
+      </tr><tr>
+        <td>21</td><td>teaching</td><td>oneway</td><td>2</td>
+        <td>0.02</td><td>0.15</td><td>92%</td><td>90%</td>
+        <td>95%</td><td>82.5%</td><td>92.5%</td>
+      </tr><tr>
+        <td>22</td><td>standard</td><td>oneway</td><td>4</td>
+        <td>0.32</td><td>0.16</td><td>84%</td><td>83.3%</td>
+        <td>80%</td><td>70%</td><td>100%</td>
+      </tr><tr>
+        <td>23</td><td>standard</td><td>oneway</td><td>5</td>
+        <td>0.44</td><td>0.21</td><td>81%</td><td>80%</td>
+        <td>87.5%</td><td>55%</td><td>97.5%</td>
+      </tr><tr>
+        <td>24</td><td>standard</td><td>oneway</td><td>5</td>
+        <td>0.63</td><td>0.28</td><td>78%</td><td>71.7%</td>
+        <td>87.5%</td><td>27.5%</td><td>100%</td>
+      </tr><tr>
+        <td>25</td><td>standard</td><td>oneway</td><td>5</td>
+        <td>0.63</td><td>0.28</td><td>75%</td><td>70.8%</td>
+        <td>87.5%</td><td>25%</td><td>100%</td>
+      </tr><tr>
+        <td>26</td><td>breather</td><td>oneway</td><td>4</td>
+        <td>0.32</td><td>0.18</td><td>88%</td><td>86.7%</td>
+        <td>85%</td><td>75%</td><td>100%</td>
+      </tr><tr>
+        <td>27</td><td>standard</td><td>oneway</td><td>4</td>
+        <td>0.47</td><td>0.26</td><td>76%</td><td>71.7%</td>
+        <td>80%</td><td>35%</td><td>100%</td>
+      </tr><tr>
+        <td>28</td><td>standard</td><td>oneway</td><td>4</td>
+        <td>0.47</td><td>0.28</td><td>74%</td><td>69.2%</td>
+        <td>75%</td><td>32.5%</td><td>100%</td>
+      </tr><tr>
+        <td>29</td><td>standard</td><td>oneway</td><td>6</td>
+        <td>0.71</td><td>0.34</td><td>72%</td><td>65.8%</td>
+        <td>92.5%</td><td>5%</td><td>100%</td>
+      </tr><tr>
+        <td>30</td><td>standard</td><td>oneway</td><td>4</td>
+        <td>0.32</td><td>0.25</td><td>71%</td><td>68.3%</td>
+        <td>70%</td><td>35%</td><td>100%</td>
+      </tr><tr>
+        <td>31</td><td>teaching</td><td>mirror</td><td>3</td>
+        <td>0.04</td><td>0.08</td><td>92%</td><td>95%</td>
+        <td>100%</td><td>85%</td><td>100%</td>
+      </tr><tr>
+        <td>32</td><td>standard</td><td>mirror</td><td>4</td>
+        <td>0.32</td><td>0.19</td><td>83%</td><td>84.2%</td>
+        <td>97.5%</td><td>55%</td><td>100%</td>
+      </tr><tr>
+        <td>33</td><td>breather</td><td>mirror</td><td>4</td>
+        <td>0.09</td><td>0.12</td><td>88%</td><td>91.7%</td>
+        <td>90%</td><td>85%</td><td>100%</td>
+      </tr><tr>
+        <td>34</td><td>standard</td><td>mirror</td><td>7</td>
+        <td>0.63</td><td>0.28</td><td>78%</td><td>77.5%</td>
+        <td>80%</td><td>52.5%</td><td>100%</td>
+      </tr><tr>
+        <td>35</td><td>standard</td><td>mirror</td><td>6</td>
+        <td>0.70</td><td>0.25</td><td>75%</td><td>75%</td>
+        <td>85%</td><td>40%</td><td>100%</td>
+      </tr><tr>
+        <td>36</td><td>standard</td><td>mirror</td><td>5</td>
+        <td>0.63</td><td>0.29</td><td>73%</td><td>70%</td>
+        <td>80%</td><td>30%</td><td>100%</td>
+      </tr><tr>
+        <td>37</td><td>standard</td><td>mirror</td><td>6</td>
+        <td>0.70</td><td>0.31</td><td>74%</td><td>70%</td>
+        <td>85%</td><td>27.5%</td><td>97.5%</td>
+      </tr><tr>
+        <td>38</td><td>standard</td><td>mirror</td><td>7</td>
+        <td>0.63</td><td>0.33</td><td>72%</td><td>68.3%</td>
+        <td>77.5%</td><td>27.5%</td><td>100%</td>
+      </tr><tr>
+        <td>39</td><td>breather</td><td>mirror</td><td>4</td>
+        <td>0.09</td><td>0.16</td><td>87%</td><td>84.2%</td>
+        <td>87.5%</td><td>67.5%</td><td>97.5%</td>
+      </tr><tr>
+        <td>40</td><td>standard</td><td>mirror</td><td>5</td>
+        <td>0.63</td><td>0.29</td><td>71%</td><td>69.2%</td>
+        <td>80%</td><td>27.5%</td><td>100%</td>
+      </tr><tr>
+        <td>41</td><td>teaching</td><td>twin</td><td>6</td>
+        <td>0.14</td><td>0.18</td><td>92%</td><td>89.2%</td>
+        <td>97.5%</td><td>72.5%</td><td>97.5%</td>
+      </tr><tr>
+        <td>42</td><td>standard</td><td>twin</td><td>6</td>
+        <td>0.70</td><td>0.30</td><td>82%</td><td>71.7%</td>
+        <td>85%</td><td>32.5%</td><td>97.5%</td>
+      </tr><tr>
+        <td>43</td><td>standard</td><td>twin</td><td>7</td>
+        <td>0.43</td><td>0.28</td><td>78%</td><td>71.7%</td>
+        <td>90%</td><td>27.5%</td><td>97.5%</td>
+      </tr><tr>
+        <td>44</td><td>standard</td><td>twin</td><td>6</td>
+        <td>0.70</td><td>0.31</td><td>75%</td><td>69.2%</td>
+        <td>77.5%</td><td>30%</td><td>100%</td>
+      </tr><tr>
+        <td>45</td><td>standard</td><td>twin</td><td>6</td>
+        <td>0.70</td><td>0.33</td><td>73%</td><td>65%</td>
+        <td>65%</td><td>30%</td><td>100%</td>
+      </tr><tr>
+        <td>46</td><td>breather</td><td>twin</td><td>6</td>
+        <td>0.03</td><td>0.20</td><td>88%</td><td>82.5%</td>
+        <td>90%</td><td>57.5%</td><td>100%</td>
+      </tr><tr>
+        <td>47</td><td>standard</td><td>twin</td><td>7</td>
+        <td>0.43</td><td>0.34</td><td>74%</td><td>67.5%</td>
+        <td>82.5%</td><td>20%</td><td>100%</td>
+      </tr><tr>
+        <td>48</td><td>standard</td><td>twin</td><td>6</td>
+        <td>0.70</td><td>0.34</td><td>72%</td><td>64.2%</td>
+        <td>70%</td><td>25%</td><td>97.5%</td>
+      </tr><tr>
+        <td>49</td><td>standard</td><td>twin</td><td>6</td>
+        <td>0.48</td><td>0.33</td><td>71%</td><td>65%</td>
+        <td>77.5%</td><td>17.5%</td><td>100%</td>
+      </tr><tr>
+        <td>50</td><td>standard</td><td>twin</td><td>7</td>
+        <td>0.43</td><td>0.36</td><td>70%</td><td>64.2%</td>
+        <td>77.5%</td><td>15%</td><td>100%</td>
+      </tr></tbody>
+  </table></div>
+</main>
+</body>
+</html>

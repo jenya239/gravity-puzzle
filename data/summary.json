@@ -1,0 +1,155 @@
+{
+  "seed": 20261218,
+  "trials": 40,
+  "ms": 13840,
+  "mechanic": {
+    "chosen": "mirror",
+    "rejected": "plate",
+    "why": "Mirrors won the pilot on the same search budget: quality 0.514 against plates 0.434. In that sample the glass had the higher aha (0.253 vs 0.141) and players still finished the levels (84% first-try vs 78%). A slash is a visible wrong idea — the greedy slide misses the socket, and a two-ply look finds the tilt that feeds the glass. Plates more often behaved like a hidden wall: either the crate was already the obvious move, or the personas quit. Crates, one-way arrows, and twin gems stayed, one band each. Sticky fusion was not shipped; gluing a piece down is hard to read and hard to undo, and these four rules already change the graph. Personas remember only a few positions and sometimes rewind; the game itself leaves undo unlimited so a dead end can be walked back."
+  },
+  "pilot": [
+    {
+      "id": "mirror",
+      "n": 8,
+      "aha": 0.25325,
+      "blend": 0.843625,
+      "giveup": 0.15633333333333332,
+      "inBand": 0.5,
+      "quality": 0.5140791666666666,
+      "ms": 232,
+      "unique": 2018,
+      "pooled": 9
+    },
+    {
+      "id": "plate",
+      "n": 8,
+      "aha": 0.140625,
+      "blend": 0.783875,
+      "giveup": 0.216375,
+      "inBand": 0.5,
+      "quality": 0.4338375,
+      "ms": 296,
+      "unique": 1779,
+      "pooled": 9
+    }
+  ],
+  "levels": 50,
+  "meanBlend": 0.8012599999999999,
+  "meanAha": 0.3777599999999999,
+  "meanOpt": 4.66,
+  "meanDifficulty": 0.21364000000000005,
+  "first10min": 0.817,
+  "persona": {
+    "novice": 0.8755,
+    "rusher": 0.5345,
+    "thinker": 0.9935000000000003
+  },
+  "standardInBand": 18,
+  "standardCount": 30,
+  "bands": [
+    {
+      "band": "base",
+      "unique": 10877,
+      "pooled": 32,
+      "simulated": 32,
+      "kept": 10,
+      "ms": 651,
+      "reasons": {
+        "simple": 2266,
+        "unsolvable": 6103,
+        "unstable": 2067,
+        "deep": 499,
+        "too_short": 709,
+        "ok": 773,
+        "gentle": 323,
+        "brute": 203,
+        "persona_hard": 43,
+        "too_long": 1
+      }
+    },
+    {
+      "band": "crate",
+      "unique": 12154,
+      "pooled": 32,
+      "simulated": 32,
+      "kept": 10,
+      "ms": 4707,
+      "reasons": {
+        "too_long": 581,
+        "brute": 861,
+        "unsolvable": 4277,
+        "unstable": 2041,
+        "mechanic_unused": 1560,
+        "simple": 1110,
+        "deep": 491,
+        "ok": 2102,
+        "gentle": 658,
+        "persona_hard": 295,
+        "too_short": 514
+      }
+    },
+    {
+      "band": "oneway",
+      "unique": 18035,
+      "pooled": 53,
+      "simulated": 53,
+      "kept": 10,
+      "ms": 2155,
+      "reasons": {
+        "unsolvable": 11031,
+        "unstable": 6347,
+        "ok": 711,
+        "mechanic_unused": 4140,
+        "gentle": 330,
+        "simple": 606,
+        "too_short": 763,
+        "brute": 186,
+        "too_long": 130,
+        "deep": 138,
+        "persona_hard": 92
+      }
+    },
+    {
+      "band": "mirror",
+      "unique": 17800,
+      "pooled": 61,
+      "simulated": 61,
+      "kept": 10,
+      "ms": 1459,
+      "reasons": {
+        "unstable": 6413,
+        "unsolvable": 10995,
+        "ok": 779,
+        "too_short": 879,
+        "simple": 592,
+        "too_long": 20,
+        "brute": 218,
+        "gentle": 478,
+        "mechanic_unused": 3711,
+        "persona_hard": 53,
+        "deep": 128
+      }
+    },
+    {
+      "band": "twin",
+      "unique": 15918,
+      "pooled": 60,
+      "simulated": 60,
+      "kept": 10,
+      "ms": 2914,
+      "reasons": {
+        "unsolvable": 13831,
+        "unstable": 6643,
+        "ok": 788,
+        "too_long": 420,
+        "brute": 202,
+        "deep": 221,
+        "simple": 263,
+        "persona_hard": 121,
+        "gentle": 161,
+        "too_short": 32
+      }
+    }
+  ],
+  "relaxStep": 3
+}

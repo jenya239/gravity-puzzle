@@ -1,0 +1,3206 @@
+[
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#..##",
+      "#..##",
+      "#..##",
+      "##..#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 4,
+        "gx": 1,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 1,
+    "solution": "RRL",
+    "opt": 3,
+    "aha": 0.043,
+    "difficulty": 0.072,
+    "lookahead": 1,
+    "states": 8,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "teaching",
+    "target": 0.98,
+    "blend": 0.967,
+    "success": {
+      "novice": 1,
+      "rusher": 0.9,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0,
+      "rusher": 0.1,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 3.3,
+      "rusher": 3.444,
+      "thinker": 3.1
+    },
+    "time": {
+      "novice": 2.617,
+      "rusher": 2.219,
+      "thinker": 3.235
+    },
+    "band": "base",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "#.###",
+      "##..#",
+      "#.###",
+      "#..##",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 2,
+        "gx": 3,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 2,
+    "solution": "LLR",
+    "opt": 3,
+    "aha": 0.009,
+    "difficulty": 0.058,
+    "lookahead": 1,
+    "states": 6,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "gentle",
+    "target": 0.96,
+    "blend": 0.992,
+    "success": {
+      "novice": 0.975,
+      "rusher": 1,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.025,
+      "rusher": 0,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 3.256,
+      "rusher": 3.675,
+      "thinker": 3.05
+    },
+    "time": {
+      "novice": 2.487,
+      "rusher": 2.238,
+      "thinker": 3.108
+    },
+    "band": "base",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "######",
+      "#..###",
+      "#.#..#",
+      "#.#.##",
+      "#...##",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 2,
+        "gx": 1,
+        "gy": 4
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 3,
+    "solution": "RLR",
+    "opt": 3,
+    "aha": 0.043,
+    "difficulty": 0.082,
+    "lookahead": 1,
+    "states": 8,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "gentle",
+    "target": 0.94,
+    "blend": 0.95,
+    "success": {
+      "novice": 1,
+      "rusher": 0.875,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0,
+      "rusher": 0.125,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 3.15,
+      "rusher": 3.714,
+      "thinker": 3.205
+    },
+    "time": {
+      "novice": 2.764,
+      "rusher": 2.514,
+      "thinker": 3.579
+    },
+    "band": "base",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "#..#.#",
+      "#.####",
+      "#....#",
+      "#..#.#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 1,
+        "gx": 2,
+        "gy": 5
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 4,
+    "solution": "RLL",
+    "opt": 3,
+    "aha": 0.043,
+    "difficulty": 0.109,
+    "lookahead": 1,
+    "states": 11,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "gentle",
+    "target": 0.92,
+    "blend": 0.9,
+    "success": {
+      "novice": 0.95,
+      "rusher": 0.75,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.05,
+      "rusher": 0.25,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 3.158,
+      "rusher": 3.533,
+      "thinker": 3.05
+    },
+    "time": {
+      "novice": 2.539,
+      "rusher": 2.283,
+      "thinker": 3.206
+    },
+    "band": "base",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "######",
+      "###..#",
+      "#..#.#",
+      "##.#.#",
+      "##...#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 2,
+        "gx": 4,
+        "gy": 4
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 5,
+    "solution": "LRL",
+    "opt": 3,
+    "aha": 0.043,
+    "difficulty": 0.082,
+    "lookahead": 1,
+    "states": 8,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "gentle",
+    "target": 0.9,
+    "blend": 0.95,
+    "success": {
+      "novice": 1,
+      "rusher": 0.85,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0,
+      "rusher": 0.15,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 3.2,
+      "rusher": 3.529,
+      "thinker": 3.4
+    },
+    "time": {
+      "novice": 2.8,
+      "rusher": 2.386,
+      "thinker": 3.698
+    },
+    "band": "base",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "##..#",
+      "##.##",
+      "##..#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 4,
+        "gx": 3,
+        "gy": 3
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 6,
+    "solution": "LL",
+    "opt": 2,
+    "aha": 0.013,
+    "difficulty": 0.045,
+    "lookahead": 1,
+    "states": 6,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "breather",
+    "target": 0.93,
+    "blend": 0.983,
+    "success": {
+      "novice": 1,
+      "rusher": 0.975,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0,
+      "rusher": 0.025,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 2.45,
+      "rusher": 2.538,
+      "thinker": 2.103
+    },
+    "time": {
+      "novice": 1.974,
+      "rusher": 1.628,
+      "thinker": 2.255
+    },
+    "band": "base",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "#.#.#",
+      "#...#",
+      "##..#",
+      "#..##",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 1,
+        "gx": 2,
+        "gy": 5
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 7,
+    "solution": "LRRL",
+    "opt": 4,
+    "aha": 0.469,
+    "difficulty": 0.145,
+    "lookahead": 1,
+    "states": 13,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "gentle",
+    "target": 0.9,
+    "blend": 0.867,
+    "success": {
+      "novice": 0.9,
+      "rusher": 0.7,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.1,
+      "rusher": 0.3,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.361,
+      "rusher": 6.214,
+      "thinker": 4.45
+    },
+    "time": {
+      "novice": 4.115,
+      "rusher": 3.687,
+      "thinker": 4.554
+    },
+    "band": "base",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "##...#",
+      "#....#",
+      "#....#",
+      "#.#..#",
+      "#..#.#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 5,
+        "gx": 4,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 8,
+    "solution": "RRRL",
+    "opt": 4,
+    "aha": 0.322,
+    "difficulty": 0.206,
+    "lookahead": 2,
+    "states": 12,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "gentle",
+    "target": 0.88,
+    "blend": 0.817,
+    "success": {
+      "novice": 1,
+      "rusher": 0.45,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0,
+      "rusher": 0.55,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.775,
+      "rusher": 5.722,
+      "thinker": 4.45
+    },
+    "time": {
+      "novice": 4.165,
+      "rusher": 3.243,
+      "thinker": 4.38
+    },
+    "band": "base",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "###.#",
+      "#..##",
+      "###.#",
+      "##..#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 2,
+        "gx": 1,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 9,
+    "solution": "LLL",
+    "opt": 3,
+    "aha": 0.009,
+    "difficulty": 0.072,
+    "lookahead": 1,
+    "states": 6,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "gentle",
+    "target": 0.87,
+    "blend": 0.967,
+    "success": {
+      "novice": 0.95,
+      "rusher": 0.95,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.05,
+      "rusher": 0.05,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 3.316,
+      "rusher": 3.526,
+      "thinker": 3.1
+    },
+    "time": {
+      "novice": 2.607,
+      "rusher": 2.126,
+      "thinker": 3.136
+    },
+    "band": "base",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#..##",
+      "##.##",
+      "#..##",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 4,
+        "gx": 1,
+        "gy": 3
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "base"
+    ],
+    "id": 10,
+    "solution": "RR",
+    "opt": 2,
+    "aha": 0.013,
+    "difficulty": 0.054,
+    "lookahead": 1,
+    "states": 6,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "gentle",
+    "target": 0.85,
+    "blend": 0.967,
+    "success": {
+      "novice": 1,
+      "rusher": 0.9,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0,
+      "rusher": 0.1,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 2.35,
+      "rusher": 2.222,
+      "thinker": 2
+    },
+    "time": {
+      "novice": 1.905,
+      "rusher": 1.455,
+      "thinker": 2.165
+    },
+    "band": "base",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "##..#",
+      "#...#",
+      "#.#.#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 3,
+        "gx": 3,
+        "gy": 4
+      }
+    ],
+    "crates": [
+      {
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 11,
+    "solution": "LR",
+    "opt": 2,
+    "aha": 0.013,
+    "difficulty": 0.059,
+    "lookahead": 1,
+    "states": 66,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "teaching",
+    "target": 0.93,
+    "blend": 0.958,
+    "success": {
+      "novice": 0.975,
+      "rusher": 0.9,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.025,
+      "rusher": 0.1,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 2.359,
+      "rusher": 2.056,
+      "thinker": 2.2
+    },
+    "time": {
+      "novice": 2.12,
+      "rusher": 1.616,
+      "thinker": 2.549
+    },
+    "band": "crate",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#..##",
+      "##..#",
+      "#..##",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 4,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [
+      {
+        "x": 1,
+        "y": 1
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 12,
+    "solution": "LRRR",
+    "opt": 4,
+    "aha": 0.469,
+    "difficulty": 0.159,
+    "lookahead": 1,
+    "states": 28,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.85,
+    "blend": 0.842,
+    "success": {
+      "novice": 0.95,
+      "rusher": 0.575,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.05,
+      "rusher": 0.425,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 6.289,
+      "rusher": 6.652,
+      "thinker": 4.7
+    },
+    "time": {
+      "novice": 4.506,
+      "rusher": 3.655,
+      "thinker": 4.603
+    },
+    "band": "crate",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "#....#",
+      "#....#",
+      "###..#",
+      "#....#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 3,
+        "gx": 3,
+        "gy": 4
+      }
+    ],
+    "crates": [
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 5
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 13,
+    "solution": "LRR",
+    "opt": 3,
+    "aha": 0.062,
+    "difficulty": 0.146,
+    "lookahead": 1,
+    "states": 75,
+    "deadEnds": 23,
+    "tempting": 0,
+    "role": "breather",
+    "target": 0.9,
+    "blend": 0.908,
+    "success": {
+      "novice": 0.875,
+      "rusher": 0.85,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.125,
+      "rusher": 0.15,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 4.343,
+      "rusher": 3.706,
+      "thinker": 3.15
+    },
+    "time": {
+      "novice": 3.307,
+      "rusher": 2.333,
+      "thinker": 3.311
+    },
+    "band": "crate",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "#..#.#",
+      "#....#",
+      "#....#",
+      "#...##",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 5,
+        "gx": 3,
+        "gy": 1
+      }
+    ],
+    "crates": [
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 4
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 14,
+    "solution": "RRRLL",
+    "opt": 5,
+    "aha": 0.646,
+    "difficulty": 0.234,
+    "lookahead": 2,
+    "states": 251,
+    "deadEnds": 26,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.82,
+    "blend": 0.825,
+    "success": {
+      "novice": 0.925,
+      "rusher": 0.55,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.075,
+      "rusher": 0.45,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 7.541,
+      "rusher": 7.364,
+      "thinker": 5.2
+    },
+    "time": {
+      "novice": 5.47,
+      "rusher": 4.237,
+      "thinker": 4.906
+    },
+    "band": "crate",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "#.#..#",
+      "#....#",
+      "#....#",
+      "##...#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 5,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 4
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 15,
+    "solution": "LLLRR",
+    "opt": 5,
+    "aha": 0.646,
+    "difficulty": 0.257,
+    "lookahead": 2,
+    "states": 251,
+    "deadEnds": 26,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.79,
+    "blend": 0.783,
+    "success": {
+      "novice": 0.825,
+      "rusher": 0.55,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0.175,
+      "rusher": 0.45,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 6.364,
+      "rusher": 7.045,
+      "thinker": 5.154
+    },
+    "time": {
+      "novice": 4.619,
+      "rusher": 4.055,
+      "thinker": 4.882
+    },
+    "band": "crate",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "###.#",
+      "###.#",
+      "#...#",
+      "#..##",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 1,
+        "gx": 2,
+        "gy": 5
+      }
+    ],
+    "crates": [
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 16,
+    "solution": "LRRLRL",
+    "opt": 6,
+    "aha": 0.48,
+    "difficulty": 0.227,
+    "lookahead": 1,
+    "states": 48,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.76,
+    "blend": 0.783,
+    "success": {
+      "novice": 0.825,
+      "rusher": 0.525,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.175,
+      "rusher": 0.475,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 7.182,
+      "rusher": 8.667,
+      "thinker": 6.5
+    },
+    "time": {
+      "novice": 5.529,
+      "rusher": 4.941,
+      "thinker": 6.673
+    },
+    "band": "crate",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "###..#",
+      "##..##",
+      "#....#",
+      "#....#",
+      "#....#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 1,
+        "gx": 4,
+        "gy": 4
+      }
+    ],
+    "crates": [
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 4
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 17,
+    "solution": "RLLL",
+    "opt": 4,
+    "aha": 0.469,
+    "difficulty": 0.257,
+    "lookahead": 2,
+    "states": 25,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.74,
+    "blend": 0.725,
+    "success": {
+      "novice": 0.875,
+      "rusher": 0.3,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.125,
+      "rusher": 0.7,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 6.114,
+      "rusher": 5.333,
+      "thinker": 4.3
+    },
+    "time": {
+      "novice": 4.308,
+      "rusher": 2.871,
+      "thinker": 4.211
+    },
+    "band": "crate",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "#.##.#",
+      "#....#",
+      "#...##",
+      "#....#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 5,
+        "gx": 3,
+        "gy": 1
+      }
+    ],
+    "crates": [
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 3
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 18,
+    "solution": "RRRLLRL",
+    "opt": 7,
+    "aha": 0.655,
+    "difficulty": 0.362,
+    "lookahead": 2,
+    "states": 257,
+    "deadEnds": 37,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.72,
+    "blend": 0.667,
+    "success": {
+      "novice": 0.775,
+      "rusher": 0.225,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.225,
+      "rusher": 0.775,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 10.419,
+      "rusher": 9.778,
+      "thinker": 7.55
+    },
+    "time": {
+      "novice": 7.397,
+      "rusher": 5.483,
+      "thinker": 6.926
+    },
+    "band": "crate",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#.#.##",
+      "##..##",
+      "#.#..#",
+      "##.#.#",
+      "#.##.#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 5,
+        "gx": 2,
+        "gy": 2
+      }
+    ],
+    "crates": [
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 3
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 19,
+    "solution": "RRLRL",
+    "opt": 5,
+    "aha": 0.434,
+    "difficulty": 0.183,
+    "lookahead": 2,
+    "states": 38,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "breather",
+    "target": 0.89,
+    "blend": 0.892,
+    "success": {
+      "novice": 0.95,
+      "rusher": 0.725,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.05,
+      "rusher": 0.275,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 7,
+      "rusher": 7.414,
+      "thinker": 5.2
+    },
+    "time": {
+      "novice": 5.283,
+      "rusher": 4.427,
+      "thinker": 5.394
+    },
+    "band": "crate",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#...##",
+      "##..##",
+      "#....#",
+      "#..#.#",
+      "#....#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 1,
+        "gx": 2,
+        "gy": 4
+      }
+    ],
+    "crates": [
+      {
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "mechanics": [
+      "crate"
+    ],
+    "id": 20,
+    "solution": "LRRLL",
+    "opt": 5,
+    "aha": 0.434,
+    "difficulty": 0.204,
+    "lookahead": 1,
+    "states": 67,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.76,
+    "blend": 0.792,
+    "success": {
+      "novice": 0.875,
+      "rusher": 0.5,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.125,
+      "rusher": 0.5,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 6,
+      "rusher": 6.35,
+      "thinker": 5.3
+    },
+    "time": {
+      "novice": 4.368,
+      "rusher": 3.458,
+      "thinker": 5.223
+    },
+    "band": "crate",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "##.###",
+      "#v...#",
+      "#..#.#",
+      "#...##",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 3,
+        "gx": 2,
+        "gy": 5
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 21,
+    "solution": "RL",
+    "opt": 2,
+    "aha": 0.022,
+    "difficulty": 0.154,
+    "lookahead": 1,
+    "states": 15,
+    "deadEnds": 7,
+    "tempting": 0,
+    "role": "teaching",
+    "target": 0.92,
+    "blend": 0.9,
+    "success": {
+      "novice": 0.95,
+      "rusher": 0.825,
+      "thinker": 0.925
+    },
+    "giveup": {
+      "novice": 0.05,
+      "rusher": 0.175,
+      "thinker": 0.075
+    },
+    "moves": {
+      "novice": 2,
+      "rusher": 2.606,
+      "thinker": 2.108
+    },
+    "time": {
+      "novice": 1.914,
+      "rusher": 1.828,
+      "thinker": 2.452
+    },
+    "band": "oneway",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "##..#",
+      "##.##",
+      "#...#",
+      "#.^##",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 4,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [
+      {
+        "x": 3,
+        "y": 3
+      }
+    ],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 22,
+    "solution": "LLRL",
+    "opt": 4,
+    "aha": 0.322,
+    "difficulty": 0.164,
+    "lookahead": 1,
+    "states": 16,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.84,
+    "blend": 0.833,
+    "success": {
+      "novice": 0.8,
+      "rusher": 0.7,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.2,
+      "rusher": 0.3,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.313,
+      "rusher": 6.143,
+      "thinker": 4.625
+    },
+    "time": {
+      "novice": 4.16,
+      "rusher": 3.729,
+      "thinker": 4.748
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "##.##",
+      "#...#",
+      "##^.#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 2,
+        "gx": 2,
+        "gy": 4
+      }
+    ],
+    "crates": [
+      {
+        "x": 3,
+        "y": 4
+      }
+    ],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 23,
+    "solution": "LRRLR",
+    "opt": 5,
+    "aha": 0.436,
+    "difficulty": 0.208,
+    "lookahead": 1,
+    "states": 51,
+    "deadEnds": 3,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.81,
+    "blend": 0.8,
+    "success": {
+      "novice": 0.875,
+      "rusher": 0.55,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0.125,
+      "rusher": 0.45,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 6.6,
+      "rusher": 6.727,
+      "thinker": 5.667
+    },
+    "time": {
+      "novice": 4.91,
+      "rusher": 3.945,
+      "thinker": 5.746
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "##..v#",
+      "#..#.#",
+      "##...#",
+      "#....#",
+      "#.^..#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 1,
+        "gx": 3,
+        "gy": 5
+      }
+    ],
+    "crates": [
+      {
+        "x": 1,
+        "y": 5
+      }
+    ],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 24,
+    "solution": "RLLRR",
+    "opt": 5,
+    "aha": 0.633,
+    "difficulty": 0.279,
+    "lookahead": 2,
+    "states": 86,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.78,
+    "blend": 0.717,
+    "success": {
+      "novice": 0.875,
+      "rusher": 0.275,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.125,
+      "rusher": 0.725,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 6.743,
+      "rusher": 6.273,
+      "thinker": 5.15
+    },
+    "time": {
+      "novice": 4.824,
+      "rusher": 3.346,
+      "thinker": 5.085
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "#.###",
+      "#..##",
+      "#.>v#",
+      "##..#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 1,
+        "gx": 3,
+        "gy": 5
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 25,
+    "solution": "RLLRL",
+    "opt": 5,
+    "aha": 0.633,
+    "difficulty": 0.284,
+    "lookahead": 2,
+    "states": 16,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.75,
+    "blend": 0.708,
+    "success": {
+      "novice": 0.875,
+      "rusher": 0.25,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.125,
+      "rusher": 0.75,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 6.086,
+      "rusher": 6.8,
+      "thinker": 5.725
+    },
+    "time": {
+      "novice": 4.662,
+      "rusher": 4.078,
+      "thinker": 5.832
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#..##",
+      "##.##",
+      "#...#",
+      "##^.#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 4,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [
+      {
+        "x": 1,
+        "y": 3
+      }
+    ],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 26,
+    "solution": "RRLR",
+    "opt": 4,
+    "aha": 0.322,
+    "difficulty": 0.179,
+    "lookahead": 2,
+    "states": 16,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "breather",
+    "target": 0.88,
+    "blend": 0.867,
+    "success": {
+      "novice": 0.85,
+      "rusher": 0.75,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.15,
+      "rusher": 0.25,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.529,
+      "rusher": 5.733,
+      "thinker": 4.45
+    },
+    "time": {
+      "novice": 4.265,
+      "rusher": 3.493,
+      "thinker": 4.565
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#..##",
+      "#.###",
+      "#..^#",
+      "##..#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 1,
+        "gx": 2,
+        "gy": 4
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 27,
+    "solution": "RLLR",
+    "opt": 4,
+    "aha": 0.469,
+    "difficulty": 0.261,
+    "lookahead": 2,
+    "states": 10,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.76,
+    "blend": 0.717,
+    "success": {
+      "novice": 0.8,
+      "rusher": 0.35,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.2,
+      "rusher": 0.65,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.406,
+      "rusher": 6.143,
+      "thinker": 4.325
+    },
+    "time": {
+      "novice": 4.102,
+      "rusher": 3.62,
+      "thinker": 4.483
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#.<##",
+      "#...#",
+      "##..#",
+      "#..##",
+      "##.v#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 4,
+        "gx": 1,
+        "gy": 1
+      }
+    ],
+    "crates": [
+      {
+        "x": 3,
+        "y": 3
+      }
+    ],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 28,
+    "solution": "LLLR",
+    "opt": 4,
+    "aha": 0.469,
+    "difficulty": 0.275,
+    "lookahead": 2,
+    "states": 59,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.74,
+    "blend": 0.692,
+    "success": {
+      "novice": 0.75,
+      "rusher": 0.325,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.25,
+      "rusher": 0.675,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.633,
+      "rusher": 6.385,
+      "thinker": 4.3
+    },
+    "time": {
+      "novice": 4.138,
+      "rusher": 3.606,
+      "thinker": 4.196
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "#.##.#",
+      "#v#.##",
+      "#....#",
+      "#.##.#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 1,
+        "gx": 4,
+        "gy": 5
+      }
+    ],
+    "crates": [
+      {
+        "x": 4,
+        "y": 2
+      }
+    ],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 29,
+    "solution": "RLLLRR",
+    "opt": 6,
+    "aha": 0.707,
+    "difficulty": 0.341,
+    "lookahead": 2,
+    "states": 50,
+    "deadEnds": 4,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.72,
+    "blend": 0.658,
+    "success": {
+      "novice": 0.925,
+      "rusher": 0.05,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.075,
+      "rusher": 0.95,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 8.541,
+      "rusher": 7,
+      "thinker": 6.45
+    },
+    "time": {
+      "novice": 5.907,
+      "rusher": 3.497,
+      "thinker": 6.147
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "#^#..#",
+      "#..^.#",
+      "#.#.##",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 4,
+        "gx": 3,
+        "gy": 2
+      }
+    ],
+    "crates": [
+      {
+        "x": 2,
+        "y": 1
+      }
+    ],
+    "mechanics": [
+      "oneway"
+    ],
+    "id": 30,
+    "solution": "LLRR",
+    "opt": 4,
+    "aha": 0.322,
+    "difficulty": 0.246,
+    "lookahead": 1,
+    "states": 26,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.71,
+    "blend": 0.683,
+    "success": {
+      "novice": 0.7,
+      "rusher": 0.35,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.3,
+      "rusher": 0.65,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 7.25,
+      "rusher": 6,
+      "thinker": 4.75
+    },
+    "time": {
+      "novice": 5.221,
+      "rusher": 3.349,
+      "thinker": 4.595
+    },
+    "band": "oneway",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "######",
+      "#..#.#",
+      "##.#.#",
+      "#./###",
+      "#....#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 4,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 31,
+    "solution": "RRR",
+    "opt": 3,
+    "aha": 0.043,
+    "difficulty": 0.082,
+    "lookahead": 1,
+    "states": 8,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "teaching",
+    "target": 0.92,
+    "blend": 0.95,
+    "success": {
+      "novice": 1,
+      "rusher": 0.85,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0,
+      "rusher": 0.15,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 3.3,
+      "rusher": 4.294,
+      "thinker": 3.15
+    },
+    "time": {
+      "novice": 2.419,
+      "rusher": 2.43,
+      "thinker": 3.082
+    },
+    "band": "mirror",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "######",
+      "#..#.#",
+      "#...b#",
+      "#.##.#",
+      "##>..#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 4,
+        "gx": 1,
+        "gy": 3
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 32,
+    "solution": "LLLL",
+    "opt": 4,
+    "aha": 0.322,
+    "difficulty": 0.193,
+    "lookahead": 2,
+    "states": 13,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.83,
+    "blend": 0.842,
+    "success": {
+      "novice": 0.975,
+      "rusher": 0.55,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.025,
+      "rusher": 0.45,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.769,
+      "rusher": 5.727,
+      "thinker": 4.1
+    },
+    "time": {
+      "novice": 4.009,
+      "rusher": 3.044,
+      "thinker": 3.803
+    },
+    "band": "mirror",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#./.#",
+      "#.###",
+      "#>#.#",
+      "#.###",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 1,
+        "gx": 1,
+        "gy": 2
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 33,
+    "solution": "RLRL",
+    "opt": 4,
+    "aha": 0.094,
+    "difficulty": 0.118,
+    "lookahead": 1,
+    "states": 10,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "breather",
+    "target": 0.88,
+    "blend": 0.917,
+    "success": {
+      "novice": 0.9,
+      "rusher": 0.85,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.1,
+      "rusher": 0.15,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 4.5,
+      "rusher": 4.706,
+      "thinker": 4.15
+    },
+    "time": {
+      "novice": 3.531,
+      "rusher": 2.912,
+      "thinker": 4.24
+    },
+    "band": "mirror",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "###..#",
+      "#.##.#",
+      "#....#",
+      "####/#",
+      "#../.#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 1,
+        "gx": 1,
+        "gy": 5
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 34,
+    "solution": "LRLRRLR",
+    "opt": 7,
+    "aha": 0.633,
+    "difficulty": 0.284,
+    "lookahead": 2,
+    "states": 15,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.78,
+    "blend": 0.775,
+    "success": {
+      "novice": 0.8,
+      "rusher": 0.525,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.2,
+      "rusher": 0.475,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 8.125,
+      "rusher": 8.571,
+      "thinker": 7.6
+    },
+    "time": {
+      "novice": 6.099,
+      "rusher": 4.923,
+      "thinker": 7.618
+    },
+    "band": "mirror",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "##..#",
+      "##./#",
+      "###b#",
+      "#>..#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 5,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 35,
+    "solution": "LLLRLR",
+    "opt": 6,
+    "aha": 0.7,
+    "difficulty": 0.246,
+    "lookahead": 1,
+    "states": 18,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.75,
+    "blend": 0.75,
+    "success": {
+      "novice": 0.85,
+      "rusher": 0.4,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.15,
+      "rusher": 0.6,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 6.735,
+      "rusher": 7.625,
+      "thinker": 6.4
+    },
+    "time": {
+      "novice": 5.048,
+      "rusher": 4.341,
+      "thinker": 6.373
+    },
+    "band": "mirror",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#.###",
+      "#..##",
+      "##..#",
+      "##/.#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 2,
+        "gx": 1,
+        "gy": 5
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 36,
+    "solution": "LRLRR",
+    "opt": 5,
+    "aha": 0.633,
+    "difficulty": 0.289,
+    "lookahead": 2,
+    "states": 17,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.73,
+    "blend": 0.7,
+    "success": {
+      "novice": 0.8,
+      "rusher": 0.3,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.2,
+      "rusher": 0.7,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.75,
+      "rusher": 6,
+      "thinker": 5.6
+    },
+    "time": {
+      "novice": 4.484,
+      "rusher": 3.691,
+      "thinker": 5.713
+    },
+    "band": "mirror",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "####b#",
+      "#.v.b#",
+      "#...##",
+      "###..#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 5,
+        "gx": 4,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 37,
+    "solution": "RRRLLR",
+    "opt": 6,
+    "aha": 0.7,
+    "difficulty": 0.307,
+    "lookahead": 2,
+    "states": 13,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.74,
+    "blend": 0.7,
+    "success": {
+      "novice": 0.85,
+      "rusher": 0.275,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0.15,
+      "rusher": 0.725,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 7.147,
+      "rusher": 7.455,
+      "thinker": 6.359
+    },
+    "time": {
+      "novice": 5.187,
+      "rusher": 4.324,
+      "thinker": 6.191
+    },
+    "band": "mirror",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#..###",
+      "#.##.#",
+      "#....#",
+      "#b####",
+      "#.b..#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 1,
+        "gx": 4,
+        "gy": 5
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 38,
+    "solution": "RLLRLLR",
+    "opt": 7,
+    "aha": 0.633,
+    "difficulty": 0.334,
+    "lookahead": 2,
+    "states": 15,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.72,
+    "blend": 0.683,
+    "success": {
+      "novice": 0.775,
+      "rusher": 0.275,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.225,
+      "rusher": 0.725,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 8.387,
+      "rusher": 9.091,
+      "thinker": 7.6
+    },
+    "time": {
+      "novice": 6.288,
+      "rusher": 5.386,
+      "thinker": 7.609
+    },
+    "band": "mirror",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "######",
+      "####.#",
+      "#v...#",
+      "#../.#",
+      "#..###",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 3,
+        "gx": 2,
+        "gy": 4
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 39,
+    "solution": "RRLL",
+    "opt": 4,
+    "aha": 0.094,
+    "difficulty": 0.159,
+    "lookahead": 1,
+    "states": 19,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "breather",
+    "target": 0.87,
+    "blend": 0.842,
+    "success": {
+      "novice": 0.875,
+      "rusher": 0.675,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0.125,
+      "rusher": 0.325,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 5,
+      "rusher": 5.407,
+      "thinker": 4.282
+    },
+    "time": {
+      "novice": 3.869,
+      "rusher": 3.322,
+      "thinker": 4.241
+    },
+    "band": "mirror",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#..##",
+      "#..##",
+      "#.###",
+      "#.b.#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 2,
+        "gx": 3,
+        "gy": 4
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "mirror"
+    ],
+    "id": 40,
+    "solution": "RLLLR",
+    "opt": 5,
+    "aha": 0.633,
+    "difficulty": 0.293,
+    "lookahead": 2,
+    "states": 13,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.71,
+    "blend": 0.692,
+    "success": {
+      "novice": 0.8,
+      "rusher": 0.275,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.2,
+      "rusher": 0.725,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 5.594,
+      "rusher": 5.364,
+      "thinker": 5.6
+    },
+    "time": {
+      "novice": 4.306,
+      "rusher": 3.205,
+      "thinker": 5.589
+    },
+    "band": "mirror",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#...##",
+      "#...##",
+      "#.#..#",
+      "####.#",
+      "#....#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 5,
+        "gx": 4,
+        "gy": 3
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "gx": 3,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 41,
+    "solution": "LLLRRL",
+    "opt": 6,
+    "aha": 0.143,
+    "difficulty": 0.176,
+    "lookahead": 1,
+    "states": 47,
+    "deadEnds": 3,
+    "tempting": 0,
+    "role": "teaching",
+    "target": 0.92,
+    "blend": 0.892,
+    "success": {
+      "novice": 0.975,
+      "rusher": 0.725,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0.025,
+      "rusher": 0.275,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 6.513,
+      "rusher": 7.172,
+      "thinker": 6.256
+    },
+    "time": {
+      "novice": 4.878,
+      "rusher": 4.093,
+      "thinker": 6.092
+    },
+    "band": "twin",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#..##",
+      "#...#",
+      "#..##",
+      "#.#.#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 2,
+        "gx": 2,
+        "gy": 5
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "gx": 3,
+        "gy": 4
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 42,
+    "solution": "RLLRLL",
+    "opt": 6,
+    "aha": 0.7,
+    "difficulty": 0.297,
+    "lookahead": 2,
+    "states": 56,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.82,
+    "blend": 0.717,
+    "success": {
+      "novice": 0.85,
+      "rusher": 0.325,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0.15,
+      "rusher": 0.675,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 7.088,
+      "rusher": 7.538,
+      "thinker": 6.538
+    },
+    "time": {
+      "novice": 5.288,
+      "rusher": 4.341,
+      "thinker": 6.471
+    },
+    "band": "twin",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "###.#",
+      "##..#",
+      "###.#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 5,
+        "gx": 1,
+        "gy": 1
+      },
+      {
+        "x": 2,
+        "y": 5,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 43,
+    "solution": "LLRLLRL",
+    "opt": 7,
+    "aha": 0.434,
+    "difficulty": 0.282,
+    "lookahead": 1,
+    "states": 24,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.78,
+    "blend": 0.717,
+    "success": {
+      "novice": 0.9,
+      "rusher": 0.275,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0.1,
+      "rusher": 0.725,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 9.278,
+      "rusher": 10.091,
+      "thinker": 7.718
+    },
+    "time": {
+      "novice": 6.638,
+      "rusher": 5.592,
+      "thinker": 7.569
+    },
+    "band": "twin",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "##.##",
+      "##..#",
+      "#...#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 5,
+        "gx": 1,
+        "gy": 1
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "gx": 1,
+        "gy": 4
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 44,
+    "solution": "LLLLRR",
+    "opt": 6,
+    "aha": 0.7,
+    "difficulty": 0.311,
+    "lookahead": 2,
+    "states": 37,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.75,
+    "blend": 0.692,
+    "success": {
+      "novice": 0.775,
+      "rusher": 0.3,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.225,
+      "rusher": 0.7,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 7.387,
+      "rusher": 8.333,
+      "thinker": 6.4
+    },
+    "time": {
+      "novice": 5.034,
+      "rusher": 4.241,
+      "thinker": 5.888
+    },
+    "band": "twin",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "######",
+      "#....#",
+      "#.#.##",
+      "#....#",
+      "#.#..#",
+      "###..#",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 4,
+        "y": 5,
+        "gx": 4,
+        "gy": 1
+      },
+      {
+        "x": 1,
+        "y": 4,
+        "gx": 4,
+        "gy": 3
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 45,
+    "solution": "RRRRLL",
+    "opt": 6,
+    "aha": 0.7,
+    "difficulty": 0.334,
+    "lookahead": 2,
+    "states": 56,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.73,
+    "blend": 0.65,
+    "success": {
+      "novice": 0.65,
+      "rusher": 0.3,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.35,
+      "rusher": 0.7,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 7.346,
+      "rusher": 8.667,
+      "thinker": 6.425
+    },
+    "time": {
+      "novice": 5.113,
+      "rusher": 4.557,
+      "thinker": 5.919
+    },
+    "band": "twin",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "###.#",
+      "#.#.#",
+      "##..#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 4,
+        "gx": 3,
+        "gy": 1
+      },
+      {
+        "x": 3,
+        "y": 4,
+        "gx": 1,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 46,
+    "solution": "LLRLLR",
+    "opt": 6,
+    "aha": 0.028,
+    "difficulty": 0.204,
+    "lookahead": 1,
+    "states": 16,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "breather",
+    "target": 0.88,
+    "blend": 0.825,
+    "success": {
+      "novice": 0.9,
+      "rusher": 0.575,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.1,
+      "rusher": 0.425,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 7.611,
+      "rusher": 8.13,
+      "thinker": 6.3
+    },
+    "time": {
+      "novice": 5.361,
+      "rusher": 4.462,
+      "thinker": 6.118
+    },
+    "band": "twin",
+    "greedyWrong": false,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "#.###",
+      "#..##",
+      "#.###",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 5,
+        "gx": 3,
+        "gy": 1
+      },
+      {
+        "x": 2,
+        "y": 5,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 47,
+    "solution": "RRLRRLR",
+    "opt": 7,
+    "aha": 0.434,
+    "difficulty": 0.339,
+    "lookahead": 2,
+    "states": 24,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.74,
+    "blend": 0.675,
+    "success": {
+      "novice": 0.825,
+      "rusher": 0.2,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.175,
+      "rusher": 0.8,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 9.364,
+      "rusher": 9.75,
+      "thinker": 7.75
+    },
+    "time": {
+      "novice": 6.673,
+      "rusher": 5.276,
+      "thinker": 7.634
+    },
+    "band": "twin",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 7,
+    "g": 2,
+    "rows": [
+      "#####",
+      "##..#",
+      "#...#",
+      "##..#",
+      "#.#.#",
+      "#...#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 1,
+        "y": 2,
+        "gx": 2,
+        "gy": 5
+      },
+      {
+        "x": 2,
+        "y": 3,
+        "gx": 1,
+        "gy": 4
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 48,
+    "solution": "LRRLRR",
+    "opt": 6,
+    "aha": 0.7,
+    "difficulty": 0.339,
+    "lookahead": 2,
+    "states": 56,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.72,
+    "blend": 0.642,
+    "success": {
+      "novice": 0.7,
+      "rusher": 0.25,
+      "thinker": 0.975
+    },
+    "giveup": {
+      "novice": 0.3,
+      "rusher": 0.75,
+      "thinker": 0.025
+    },
+    "moves": {
+      "novice": 7.286,
+      "rusher": 8,
+      "thinker": 6.205
+    },
+    "time": {
+      "novice": 5.288,
+      "rusher": 4.576,
+      "thinker": 6.204
+    },
+    "band": "twin",
+    "greedyWrong": true,
+    "retreat": true
+  },
+  {
+    "w": 6,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "######",
+      "#...##",
+      "#.##.#",
+      "#..###",
+      "##.###",
+      "######"
+    ],
+    "gems": [
+      {
+        "x": 2,
+        "y": 4,
+        "gx": 1,
+        "gy": 1
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "gx": 3,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 49,
+    "solution": "RRLRRL",
+    "opt": 6,
+    "aha": 0.48,
+    "difficulty": 0.334,
+    "lookahead": 2,
+    "states": 20,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.71,
+    "blend": 0.65,
+    "success": {
+      "novice": 0.775,
+      "rusher": 0.175,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.225,
+      "rusher": 0.825,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 9.581,
+      "rusher": 7.714,
+      "thinker": 6.3
+    },
+    "time": {
+      "novice": 6.869,
+      "rusher": 4.382,
+      "thinker": 6.196
+    },
+    "band": "twin",
+    "greedyWrong": true,
+    "retreat": false
+  },
+  {
+    "w": 5,
+    "h": 6,
+    "g": 2,
+    "rows": [
+      "#####",
+      "#...#",
+      "#..##",
+      "#...#",
+      "###.#",
+      "#####"
+    ],
+    "gems": [
+      {
+        "x": 3,
+        "y": 4,
+        "gx": 1,
+        "gy": 1
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "gx": 2,
+        "gy": 1
+      }
+    ],
+    "crates": [],
+    "mechanics": [
+      "twin"
+    ],
+    "id": 50,
+    "solution": "RRLRRLL",
+    "opt": 7,
+    "aha": 0.434,
+    "difficulty": 0.357,
+    "lookahead": 2,
+    "states": 24,
+    "deadEnds": 0,
+    "tempting": 0,
+    "role": "standard",
+    "target": 0.7,
+    "blend": 0.642,
+    "success": {
+      "novice": 0.775,
+      "rusher": 0.15,
+      "thinker": 1
+    },
+    "giveup": {
+      "novice": 0.225,
+      "rusher": 0.85,
+      "thinker": 0
+    },
+    "moves": {
+      "novice": 8.968,
+      "rusher": 9,
+      "thinker": 8.3
+    },
+    "time": {
+      "novice": 6.447,
+      "rusher": 4.879,
+      "thinker": 7.978
+    },
+    "band": "twin",
+    "greedyWrong": true,
+    "retreat": false
+  }
+]
